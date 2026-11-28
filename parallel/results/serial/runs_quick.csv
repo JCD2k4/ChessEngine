@@ -1,0 +1,10 @@
+mode,position,depth,kind,ranks,threads,workers,rep,time,nodes,answer,correct,first,imbalance
+perft,start,4,serial,1,1,1,0,0.003,197281,197281,True,,
+perft,kiwipete,3,serial,1,1,1,0,0.002,97862,97862,True,,
+search,start,6,serial,1,1,1,0,0.153,1740679,b1c3 -81,True,,
+search,middlegame,6,serial,1,1,1,0,0.272,2460585,b1c3 -89,True,,
+search,kiwipete,7,serial,1,1,1,0,0.265,2087747,e2a6 159,True,,
+search,endgame,9,serial,1,1,1,0,0.29,3855050,b4f4 112,True,,
+perft,start,2,serial,1,1,1,0,0.0,400,400,True,,
+perft,start,3,serial,1,1,1,0,0.0,8902,8902,True,,
+perft,start,5,serial,1,1,1,0,0.081,4865609,4865609,True,,

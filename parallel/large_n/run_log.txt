@@ -1,0 +1,182 @@
+[  1/181] ceiling perft d7       rep 0 ceiling  1x1     52.661 s  3195901860
+[  2/181] ceiling perft d7       rep 0 ceiling  2x1     54.213 s  3195901860
+[  3/181] ceiling perft d7       rep 0 ceiling  4x1     57.233 s  3195901860
+[  4/181] ceiling perft d7       rep 0 ceiling  8x1     69.472 s  3195901860
+[  5/181] ceiling perft d7       rep 0 ceiling 16x1    115.749 s  3195901860
+[  6/181] weak 500/worker        rep 0 openmp  1x1      3.531 s  
+[  7/181] weak 500/worker        rep 0 openmp  1x2      3.591 s  
+[  8/181] weak 500/worker        rep 0 openmp  1x4      3.841 s  
+[  9/181] weak 500/worker        rep 0 openmp  1x8      4.679 s  
+[ 10/181] weak 500/worker        rep 0 openmp  1x16     8.067 s  
+[ 11/181] weak 500/worker        rep 0 mpi     2x1      3.711 s  
+[ 12/181] weak 500/worker        rep 0 mpi     4x1      3.923 s  
+[ 13/181] weak 500/worker        rep 0 mpi     8x1      4.951 s  
+[ 14/181] weak 500/worker        rep 0 mpi    16x1      8.482 s  
+[ 15/181] weak 500/worker        rep 0 hybrid  2x2      3.874 s  
+[ 16/181] weak 500/worker        rep 0 hybrid  2x4      4.809 s  
+[ 17/181] weak 500/worker        rep 0 hybrid  2x8      8.018 s  
+[ 18/181] weak 500/worker        rep 0 hybrid  4x4      8.804 s  
+[ 19/181] weak 500/worker        rep 1 openmp  1x1      3.504 s  
+[ 20/181] weak 500/worker        rep 1 openmp  1x2      3.639 s  
+[ 21/181] weak 500/worker        rep 1 openmp  1x4      4.043 s  
+[ 22/181] weak 500/worker        rep 1 openmp  1x8      5.381 s  
+[ 23/181] weak 500/worker        rep 1 openmp  1x16    10.862 s  
+[ 24/181] weak 500/worker        rep 1 mpi     2x1      3.872 s  
+[ 25/181] weak 500/worker        rep 1 mpi     4x1      4.027 s  
+[ 26/181] weak 500/worker        rep 1 mpi     8x1      5.201 s  
+[ 27/181] weak 500/worker        rep 1 mpi    16x1      9.332 s  
+[ 28/181] weak 500/worker        rep 1 hybrid  2x2      4.024 s  
+[ 29/181] weak 500/worker        rep 1 hybrid  2x4      5.056 s  
+[ 30/181] weak 500/worker        rep 1 hybrid  2x8      7.992 s  
+[ 31/181] weak 500/worker        rep 1 hybrid  4x4      8.527 s  
+[ 32/181] weak 500/worker        rep 2 openmp  1x1      3.524 s  
+[ 33/181] weak 500/worker        rep 2 openmp  1x2      3.652 s  
+[ 34/181] weak 500/worker        rep 2 openmp  1x4      3.998 s  
+[ 35/181] weak 500/worker        rep 2 openmp  1x8      5.139 s  
+[ 36/181] weak 500/worker        rep 2 openmp  1x16     8.356 s  
+[ 37/181] weak 500/worker        rep 2 mpi     2x1      3.857 s  
+[ 38/181] weak 500/worker        rep 2 mpi     4x1      3.944 s  
+[ 39/181] weak 500/worker        rep 2 mpi     8x1      5.033 s  
+[ 40/181] weak 500/worker        rep 2 mpi    16x1      8.859 s  
+[ 41/181] weak 500/worker        rep 2 hybrid  2x2      3.980 s  
+[ 42/181] weak 500/worker        rep 2 hybrid  2x4      4.867 s  
+[ 43/181] weak 500/worker        rep 2 hybrid  2x8      8.148 s  
+[ 44/181] weak 500/worker        rep 2 hybrid  4x4      8.277 s  
+[ 45/181] weak 4000/worker       rep 0 openmp  1x1     28.546 s  
+[ 46/181] weak 4000/worker       rep 0 openmp  1x2     30.119 s  
+[ 47/181] weak 4000/worker       rep 0 openmp  1x4     31.309 s  
+[ 48/181] weak 4000/worker       rep 0 openmp  1x8     38.775 s  
+[ 49/181] weak 4000/worker       rep 0 openmp  1x16    65.139 s  
+[ 50/181] weak 4000/worker       rep 0 mpi     2x1     29.955 s  
+[ 51/181] weak 4000/worker       rep 0 mpi     4x1     31.489 s  
+[ 52/181] weak 4000/worker       rep 0 mpi     8x1     38.765 s  
+[ 53/181] weak 4000/worker       rep 0 mpi    16x1     69.180 s  
+[ 54/181] weak 4000/worker       rep 0 hybrid  2x2     30.903 s  
+[ 55/181] weak 4000/worker       rep 0 hybrid  2x4     38.732 s  
+[ 56/181] weak 4000/worker       rep 0 hybrid  2x8     65.853 s  
+[ 57/181] weak 4000/worker       rep 0 hybrid  4x4     65.721 s  
+[ 58/181] weak 4000/worker       rep 1 openmp  1x1     28.590 s  
+[ 59/181] weak 4000/worker       rep 1 openmp  1x2     29.745 s  
+[ 60/181] weak 4000/worker       rep 1 openmp  1x4     32.186 s  
+[ 61/181] weak 4000/worker       rep 1 openmp  1x8     39.585 s  
+[ 62/181] weak 4000/worker       rep 1 openmp  1x16    65.423 s  
+[ 63/181] weak 4000/worker       rep 1 mpi     2x1     30.115 s  
+[ 64/181] weak 4000/worker       rep 1 mpi     4x1     32.702 s  
+[ 65/181] weak 4000/worker       rep 1 mpi     8x1     40.291 s  
+[ 66/181] weak 4000/worker       rep 1 mpi    16x1     71.006 s  
+[ 67/181] weak 4000/worker       rep 1 hybrid  2x2     31.424 s  
+[ 68/181] weak 4000/worker       rep 1 hybrid  2x4     39.959 s  
+[ 69/181] weak 4000/worker       rep 1 hybrid  2x8     67.311 s  
+[ 70/181] weak 4000/worker       rep 1 hybrid  4x4     70.192 s  
+[ 71/181] weak 4000/worker       rep 2 openmp  1x1     28.950 s  
+[ 72/181] weak 4000/worker       rep 2 openmp  1x2     30.118 s  
+[ 73/181] weak 4000/worker       rep 2 openmp  1x4     31.678 s  
+[ 74/181] weak 4000/worker       rep 2 openmp  1x8     40.283 s  
+[ 75/181] weak 4000/worker       rep 2 openmp  1x16    66.308 s  
+[ 76/181] weak 4000/worker       rep 2 mpi     2x1     30.053 s  
+[ 77/181] weak 4000/worker       rep 2 mpi     4x1     33.041 s  
+[ 78/181] weak 4000/worker       rep 2 mpi     8x1     42.076 s  
+[ 79/181] weak 4000/worker       rep 2 mpi    16x1     71.554 s  
+[ 80/181] weak 4000/worker       rep 2 hybrid  2x2     31.324 s  
+[ 81/181] weak 4000/worker       rep 2 hybrid  2x4     41.987 s  
+[ 82/181] weak 4000/worker       rep 2 hybrid  2x8     68.412 s  
+[ 83/181] weak 4000/worker       rep 2 hybrid  4x4     67.292 s  
+[ 84/181] perft d7               rep 0 serial  1x1     53.739 s  3195901860
+[ 85/181] perft d7               rep 0 openmp  1x1     53.189 s  3195901860
+[ 86/181] perft d7               rep 0 openmp  1x2     27.417 s  3195901860
+[ 87/181] perft d7               rep 0 openmp  1x4     14.634 s  3195901860
+[ 88/181] perft d7               rep 0 openmp  1x8      9.303 s  3195901860
+[ 89/181] perft d7               rep 0 openmp  1x16     7.787 s  3195901860
+[ 90/181] perft d7               rep 0 mpi     2x1     28.258 s  3195901860
+[ 91/181] perft d7               rep 0 mpi     4x1     15.053 s  3195901860
+[ 92/181] perft d7               rep 0 mpi     8x1      9.985 s  3195901860
+[ 93/181] perft d7               rep 0 mpi    16x1      8.590 s  3195901860
+[ 94/181] perft d7               rep 0 hybrid  2x2     15.028 s  3195901860
+[ 95/181] perft d7               rep 0 hybrid  2x4      9.904 s  3195901860
+[ 96/181] perft d7               rep 0 hybrid  2x8      7.778 s  3195901860
+[ 97/181] perft d7               rep 0 hybrid  4x4      7.971 s  3195901860
+[ 98/181] perft d7               rep 1 serial  1x1     52.868 s  3195901860
+[ 99/181] perft d7               rep 1 openmp  1x1     53.466 s  3195901860
+[100/181] perft d7               rep 1 openmp  1x2     27.394 s  3195901860
+[101/181] perft d7               rep 1 openmp  1x4     14.564 s  3195901860
+[102/181] perft d7               rep 1 openmp  1x8     10.357 s  3195901860
+[103/181] perft d7               rep 1 openmp  1x16     8.238 s  3195901860
+[104/181] perft d7               rep 1 mpi     2x1     28.798 s  3195901860
+[105/181] perft d7               rep 1 mpi     4x1     16.002 s  3195901860
+[106/181] perft d7               rep 1 mpi     8x1      9.998 s  3195901860
+[107/181] perft d7               rep 1 mpi    16x1      9.049 s  3195901860
+[108/181] perft d7               rep 1 hybrid  2x2     14.942 s  3195901860
+[109/181] perft d7               rep 1 hybrid  2x4      9.477 s  3195901860
+[110/181] perft d7               rep 1 hybrid  2x8      8.055 s  3195901860
+[111/181] perft d7               rep 1 hybrid  4x4      7.840 s  3195901860
+[112/181] perft d7               rep 2 serial  1x1     52.509 s  3195901860
+[113/181] perft d7               rep 2 openmp  1x1     53.329 s  3195901860
+[114/181] perft d7               rep 2 openmp  1x2     27.522 s  3195901860
+[115/181] perft d7               rep 2 openmp  1x4     14.452 s  3195901860
+[116/181] perft d7               rep 2 openmp  1x8      9.288 s  3195901860
+[117/181] perft d7               rep 2 openmp  1x16     8.008 s  3195901860
+[118/181] perft d7               rep 2 mpi     2x1     28.219 s  3195901860
+[119/181] perft d7               rep 2 mpi     4x1     15.156 s  3195901860
+[120/181] perft d7               rep 2 mpi     8x1      9.607 s  3195901860
+[121/181] perft d7               rep 2 mpi    16x1      8.387 s  3195901860
+[122/181] perft d7               rep 2 hybrid  2x2     16.086 s  3195901860
+[123/181] perft d7               rep 2 hybrid  2x4     10.187 s  3195901860
+[124/181] perft d7               rep 2 hybrid  2x8      8.100 s  3195901860
+[125/181] perft d7               rep 2 hybrid  4x4      8.153 s  3195901860
+[126/181] search start d10       rep 0 serial  1x1    261.734 s  a2a4 -100
+[127/181] search start d10       rep 0 openmp  1x1    287.934 s  a2a4 -100
+[128/181] search start d10       rep 0 openmp  1x2    166.249 s  a2a4 -100
+[129/181] search start d10       rep 0 openmp  1x4    108.021 s  a2a4 -100
+[130/181] search start d10       rep 0 openmp  1x8     91.360 s  a2a4 -100
+[131/181] search start d10       rep 0 openmp  1x16    97.384 s  a2a4 -100
+[132/181] search start d10       rep 0 mpi     2x1    189.843 s  a2a4 -100
+[133/181] search start d10       rep 0 mpi     4x1    143.465 s  a2a4 -100
+[134/181] search start d10       rep 0 mpi     8x1    116.755 s  a2a4 -100
+[135/181] search start d10       rep 0 mpi    16x1    164.202 s  a2a4 -100
+[136/181] search start d10       rep 0 hybrid  2x2    121.500 s  a2a4 -100
+[137/181] search start d10       rep 0 hybrid  2x4     97.464 s  a2a4 -100
+[138/181] search start d10       rep 0 hybrid  2x8    101.857 s  a2a4 -100
+[139/181] search start d10       rep 0 hybrid  4x4    102.427 s  a2a4 -100
+[140/181] search middlegame d10  rep 0 serial  1x1    374.295 s  b1c3 -115
+[141/181] search middlegame d10  rep 0 openmp  1x1    429.305 s  b1c3 -115
+[142/181] search middlegame d10  rep 0 openmp  1x2    239.442 s  b1c3 -115
+[143/181] search middlegame d10  rep 0 openmp  1x4    169.081 s  b1c3 -115
+[144/181] search middlegame d10  rep 0 openmp  1x8    145.955 s  b1c3 -115
+[145/181] search middlegame d10  rep 0 openmp  1x16   157.883 s  b1c3 -115
+[146/181] search middlegame d10  rep 0 mpi     2x1    312.702 s  b1c3 -115
+[147/181] search middlegame d10  rep 0 mpi     4x1    225.463 s  b1c3 -115
+[148/181] search middlegame d10  rep 0 mpi     8x1    182.220 s  b1c3 -115
+[149/181] search middlegame d10  rep 0 mpi    16x1    269.486 s  b1c3 -115
+[150/181] search middlegame d10  rep 0 hybrid  2x2    216.518 s  b1c3 -115
+[151/181] search middlegame d10  rep 0 hybrid  2x4    173.068 s  b1c3 -115
+[152/181] search middlegame d10  rep 0 hybrid  2x8    165.020 s  b1c3 -115
+[153/181] search middlegame d10  rep 0 hybrid  4x4    172.068 s  b1c3 -115
+[154/181] search kiwipete d11    rep 0 serial  1x1    178.359 s  d5e6 108
+[155/181] search kiwipete d11    rep 0 openmp  1x1    182.933 s  d5e6 108
+[156/181] search kiwipete d11    rep 0 openmp  1x2    120.570 s  d5e6 108
+[157/181] search kiwipete d11    rep 0 openmp  1x4     94.197 s  d5e6 108
+[158/181] search kiwipete d11    rep 0 openmp  1x8     95.680 s  d5e6 108
+[159/181] search kiwipete d11    rep 0 openmp  1x16    98.095 s  d5e6 108
+[160/181] search kiwipete d11    rep 0 mpi     2x1    141.755 s  d5e6 108
+[161/181] search kiwipete d11    rep 0 mpi     4x1    116.921 s  d5e6 108
+[162/181] search kiwipete d11    rep 0 mpi     8x1    120.374 s  d5e6 108
+[163/181] search kiwipete d11    rep 0 mpi    16x1    196.445 s  d5e6 108
+[164/181] search kiwipete d11    rep 0 hybrid  2x2     98.231 s  d5e6 108
+[165/181] search kiwipete d11    rep 0 hybrid  2x4     97.968 s  d5e6 108
+[166/181] search kiwipete d11    rep 0 hybrid  2x8    100.307 s  d5e6 108
+[167/181] search kiwipete d11    rep 0 hybrid  4x4    102.620 s  d5e6 108
+[168/181] perft d8               rep 0 serial  1x1   1391.103 s  84998978956
+[169/181] perft d8               rep 0 openmp  1x1   1412.352 s  84998978956
+[170/181] perft d8               rep 0 openmp  1x2    736.599 s  84998978956
+[171/181] perft d8               rep 0 openmp  1x4    388.499 s  84998978956
+[172/181] perft d8               rep 0 openmp  1x8    242.539 s  84998978956
+[173/181] perft d8               rep 0 openmp  1x16   199.161 s  84998978956
+[174/181] perft d8               rep 0 mpi     2x1    774.920 s  84998978956
+[175/181] perft d8               rep 0 mpi     4x1    414.373 s  84998978956
+[176/181] perft d8               rep 0 mpi     8x1    253.768 s  84998978956
+[177/181] perft d8               rep 0 mpi    16x1    217.714 s  84998978956
+[178/181] perft d8               rep 0 hybrid  2x2    405.169 s  84998978956
+[179/181] perft d8               rep 0 hybrid  2x4    246.384 s  84998978956
+[180/181] perft d8               rep 0 hybrid  2x8    202.273 s  84998978956
+[181/181] perft d8               rep 0 hybrid  4x4    207.419 s  84998978956
+done: /home/jdavey1/cpp-stuff/chess_engine/parallel/large_n/runs.csv

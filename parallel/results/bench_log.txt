@@ -1,0 +1,359 @@
+[  1/358] perft start d6 serial  1x1    1.837 s  119060324
+[  2/358] perft start d6 openmp  1x1    1.858 s  119060324
+[  3/358] perft start d6 openmp  1x2    0.937 s  119060324
+[  4/358] perft start d6 openmp  1x4    0.515 s  119060324
+[  5/358] perft start d6 openmp  1x8    0.330 s  119060324
+[  6/358] perft start d6 openmp  1x16   0.255 s  119060324
+[  7/358] perft start d6 mpi     2x1    0.974 s  119060324
+[  8/358] perft start d6 mpi     4x1    0.531 s  119060324
+[  9/358] perft start d6 mpi     8x1    0.345 s  119060324
+[ 10/358] perft start d6 mpi    16x1    0.305 s  119060324
+[ 11/358] perft start d6 hybrid  2x2    0.508 s  119060324
+[ 12/358] perft start d6 hybrid  2x4    0.325 s  119060324
+[ 13/358] perft start d6 hybrid  2x8    0.269 s  119060324
+[ 14/358] perft start d6 hybrid  4x2    0.315 s  119060324
+[ 15/358] perft start d6 hybrid  4x4    0.267 s  119060324
+[ 16/358] perft start d6 hybrid  8x2    0.270 s  119060324
+[ 17/358] perft kiwipete d5 serial  1x1    3.336 s  193690690
+[ 18/358] perft kiwipete d5 openmp  1x1    3.434 s  193690690
+[ 19/358] perft kiwipete d5 openmp  1x2    1.742 s  193690690
+[ 20/358] perft kiwipete d5 openmp  1x4    0.901 s  193690690
+[ 21/358] perft kiwipete d5 openmp  1x8    0.558 s  193690690
+[ 22/358] perft kiwipete d5 openmp  1x16   0.479 s  193690690
+[ 23/358] perft kiwipete d5 mpi     2x1    1.739 s  193690690
+[ 24/358] perft kiwipete d5 mpi     4x1    0.866 s  193690690
+[ 25/358] perft kiwipete d5 mpi     8x1    0.567 s  193690690
+[ 26/358] perft kiwipete d5 mpi    16x1    0.452 s  193690690
+[ 27/358] perft kiwipete d5 hybrid  2x2    0.881 s  193690690
+[ 28/358] perft kiwipete d5 hybrid  2x4    0.548 s  193690690
+[ 29/358] perft kiwipete d5 hybrid  2x8    0.440 s  193690690
+[ 30/358] perft kiwipete d5 hybrid  4x2    0.572 s  193690690
+[ 31/358] perft kiwipete d5 hybrid  4x4    0.456 s  193690690
+[ 32/358] perft kiwipete d5 hybrid  8x2    0.453 s  193690690
+[ 33/358] search start d8 serial  1x1    6.698 s  a2a4 -93
+[ 34/358] search start d8 openmp  1x1    7.882 s  a2a4 -93
+[ 35/358] search start d8 openmp  1x2    4.354 s  a2a4 -93
+[ 36/358] search start d8 openmp  1x4    2.803 s  a2a4 -93
+[ 37/358] search start d8 openmp  1x8    2.091 s  a2a4 -93
+[ 38/358] search start d8 openmp  1x16   1.721 s  a2a4 -93
+[ 39/358] search start d8 mpi     2x1    4.590 s  a2a4 -93
+[ 40/358] search start d8 mpi     4x1    3.109 s  a2a4 -93
+[ 41/358] search start d8 mpi     8x1    2.672 s  a2a4 -93
+[ 42/358] search start d8 mpi    16x1    3.552 s  a2a4 -93
+[ 43/358] search start d8 hybrid  2x2    3.083 s  a2a4 -93
+[ 44/358] search start d8 hybrid  2x4    2.147 s  a2a4 -93
+[ 45/358] search start d8 hybrid  2x8    1.829 s  a2a4 -93
+[ 46/358] search start d8 hybrid  4x2    2.453 s  a2a4 -93
+[ 47/358] search start d8 hybrid  4x4    2.037 s  a2a4 -93
+[ 48/358] search start d8 hybrid  8x2    2.345 s  a2a4 -93
+[ 49/358] search middlegame d8 serial  1x1   12.390 s  d2d4 -113
+[ 50/358] search middlegame d8 openmp  1x1   13.468 s  d2d4 -113
+[ 51/358] search middlegame d8 openmp  1x2    7.134 s  d2d4 -113
+[ 52/358] search middlegame d8 openmp  1x4    4.113 s  d2d4 -113
+[ 53/358] search middlegame d8 openmp  1x8    3.058 s  d2d4 -113
+[ 54/358] search middlegame d8 openmp  1x16   3.223 s  d2d4 -113
+[ 55/358] search middlegame d8 mpi     2x1   10.527 s  d2d4 -113
+[ 56/358] search middlegame d8 mpi     4x1    6.608 s  d2d4 -113
+[ 57/358] search middlegame d8 mpi     8x1    4.489 s  d2d4 -113
+[ 58/358] search middlegame d8 mpi    16x1    5.881 s  d2d4 -113
+[ 59/358] search middlegame d8 hybrid  2x2    6.809 s  d2d4 -113
+[ 60/358] search middlegame d8 hybrid  2x4    4.813 s  d2d4 -113
+[ 61/358] search middlegame d8 hybrid  2x8    4.265 s  d2d4 -113
+[ 62/358] search middlegame d8 hybrid  4x2    5.054 s  d2d4 -113
+[ 63/358] search middlegame d8 hybrid  4x4    4.210 s  d2d4 -113
+[ 64/358] search middlegame d8 hybrid  8x2    4.412 s  d2d4 -113
+[ 65/358] search kiwipete d9 serial  1x1    6.713 s  e2a6 136
+[ 66/358] search kiwipete d9 openmp  1x1    6.950 s  e2a6 136
+[ 67/358] search kiwipete d9 openmp  1x2    4.705 s  e2a6 136
+[ 68/358] search kiwipete d9 openmp  1x4    3.467 s  e2a6 136
+[ 69/358] search kiwipete d9 openmp  1x8    3.035 s  e2a6 136
+[ 70/358] search kiwipete d9 openmp  1x16   3.086 s  e2a6 136
+[ 71/358] search kiwipete d9 mpi     2x1    5.048 s  e2a6 136
+[ 72/358] search kiwipete d9 mpi     4x1    3.907 s  e2a6 136
+[ 73/358] search kiwipete d9 mpi     8x1    3.925 s  e2a6 136
+[ 74/358] search kiwipete d9 mpi    16x1    6.134 s  e2a6 136
+[ 75/358] search kiwipete d9 hybrid  2x2    3.582 s  e2a6 136
+[ 76/358] search kiwipete d9 hybrid  2x4    3.106 s  e2a6 136
+[ 77/358] search kiwipete d9 hybrid  2x8    3.143 s  e2a6 136
+[ 78/358] search kiwipete d9 hybrid  4x2    3.223 s  e2a6 136
+[ 79/358] search kiwipete d9 hybrid  4x4    3.243 s  e2a6 136
+[ 80/358] search kiwipete d9 hybrid  8x2    3.593 s  e2a6 136
+[ 81/358] search endgame d11 serial  1x1    4.399 s  b4f4 110
+[ 82/358] search endgame d11 openmp  1x1    4.743 s  b4f4 110
+[ 83/358] search endgame d11 openmp  1x2    2.891 s  b4f4 110
+[ 84/358] search endgame d11 openmp  1x4    1.873 s  b4f4 110
+[ 85/358] search endgame d11 openmp  1x8    1.367 s  b4f4 110
+[ 86/358] search endgame d11 openmp  1x16   1.226 s  b4f4 110
+[ 87/358] search endgame d11 mpi     2x1    3.148 s  b4f4 110
+[ 88/358] search endgame d11 mpi     4x1    2.189 s  b4f4 110
+[ 89/358] search endgame d11 mpi     8x1    2.019 s  b4f4 110
+[ 90/358] search endgame d11 mpi    16x1    2.030 s  b4f4 110
+[ 91/358] search endgame d11 hybrid  2x2    2.192 s  b4f4 110
+[ 92/358] search endgame d11 hybrid  2x4    1.569 s  b4f4 110
+[ 93/358] search endgame d11 hybrid  2x8    1.300 s  b4f4 110
+[ 94/358] search endgame d11 hybrid  4x2    1.699 s  b4f4 110
+[ 95/358] search endgame d11 hybrid  4x4    1.345 s  b4f4 110
+[ 96/358] search endgame d11 hybrid  8x2    1.502 s  b4f4 110
+[ 97/358] perft start d4 serial  1x1    0.003 s  197281
+[ 98/358] perft start d4 openmp  1x1    0.003 s  197281
+[ 99/358] perft start d4 openmp  1x2    0.002 s  197281
+[100/358] perft start d4 openmp  1x4    0.001 s  197281
+[101/358] perft start d4 openmp  1x8    0.001 s  197281
+[102/358] perft start d4 openmp  1x16   0.013 s  197281
+[103/358] perft start d4 mpi     2x1    0.002 s  197281
+[104/358] perft start d4 mpi     4x1    0.001 s  197281
+[105/358] perft start d4 mpi     8x1    0.001 s  197281
+[106/358] perft start d4 mpi    16x1    0.001 s  197281
+[107/358] perft start d5 serial  1x1    0.078 s  4865609
+[108/358] perft start d5 openmp  1x1    0.077 s  4865609
+[109/358] perft start d5 openmp  1x2    0.041 s  4865609
+[110/358] perft start d5 openmp  1x4    0.021 s  4865609
+[111/358] perft start d5 openmp  1x8    0.013 s  4865609
+[112/358] perft start d5 openmp  1x16   0.022 s  4865609
+[113/358] perft start d5 mpi     2x1    0.039 s  4865609
+[114/358] perft start d5 mpi     4x1    0.021 s  4865609
+[115/358] perft start d5 mpi     8x1    0.017 s  4865609
+[116/358] perft start d5 mpi    16x1    0.016 s  4865609
+[117/358] perft start d7 serial  1x1   51.785 s  3195901860
+[118/358] perft start d7 openmp  1x1   52.642 s  3195901860
+[119/358] perft start d7 openmp  1x2   26.944 s  3195901860
+[120/358] perft start d7 openmp  1x4   14.037 s  3195901860
+[121/358] perft start d7 openmp  1x8    8.822 s  3195901860
+[122/358] perft start d7 openmp  1x16   7.711 s  3195901860
+[123/358] perft start d7 mpi     2x1   27.726 s  3195901860
+[124/358] perft start d7 mpi     4x1   14.600 s  3195901860
+[125/358] perft start d7 mpi     8x1    9.576 s  3195901860
+[126/358] perft start d7 mpi    16x1    7.954 s  3195901860
+[127/358] perft start d6 serial  1x1    1.845 s  119060324
+[128/358] perft start d6 openmp  1x1    1.865 s  119060324
+[129/358] perft start d6 openmp  1x2    0.958 s  119060324
+[130/358] perft start d6 openmp  1x4    0.487 s  119060324
+[131/358] perft start d6 openmp  1x8    0.313 s  119060324
+[132/358] perft start d6 openmp  1x16   0.277 s  119060324
+[133/358] perft start d6 mpi     2x1    0.977 s  119060324
+[134/358] perft start d6 mpi     4x1    0.520 s  119060324
+[135/358] perft start d6 mpi     8x1    0.358 s  119060324
+[136/358] perft start d6 mpi    16x1    0.307 s  119060324
+[137/358] perft start d6 hybrid  2x2    0.547 s  119060324
+[138/358] perft start d6 hybrid  2x4    0.336 s  119060324
+[139/358] perft start d6 hybrid  2x8    0.269 s  119060324
+[140/358] perft start d6 hybrid  4x2    0.337 s  119060324
+[141/358] perft start d6 hybrid  4x4    0.273 s  119060324
+[142/358] perft start d6 hybrid  8x2    0.273 s  119060324
+[143/358] perft kiwipete d5 serial  1x1    3.370 s  193690690
+[144/358] perft kiwipete d5 openmp  1x1    3.464 s  193690690
+[145/358] perft kiwipete d5 openmp  1x2    1.751 s  193690690
+[146/358] perft kiwipete d5 openmp  1x4    0.983 s  193690690
+[147/358] perft kiwipete d5 openmp  1x8    0.625 s  193690690
+[148/358] perft kiwipete d5 openmp  1x16   0.505 s  193690690
+[149/358] perft kiwipete d5 mpi     2x1    1.697 s  193690690
+[150/358] perft kiwipete d5 mpi     4x1    0.909 s  193690690
+[151/358] perft kiwipete d5 mpi     8x1    0.572 s  193690690
+[152/358] perft kiwipete d5 mpi    16x1    0.485 s  193690690
+[153/358] perft kiwipete d5 hybrid  2x2    0.898 s  193690690
+[154/358] perft kiwipete d5 hybrid  2x4    0.551 s  193690690
+[155/358] perft kiwipete d5 hybrid  2x8    0.471 s  193690690
+[156/358] perft kiwipete d5 hybrid  4x2    0.557 s  193690690
+[157/358] perft kiwipete d5 hybrid  4x4    0.439 s  193690690
+[158/358] perft kiwipete d5 hybrid  8x2    0.453 s  193690690
+[159/358] search start d8 serial  1x1    6.851 s  a2a4 -93
+[160/358] search start d8 openmp  1x1    7.426 s  a2a4 -93
+[161/358] search start d8 openmp  1x2    4.273 s  a2a4 -93
+[162/358] search start d8 openmp  1x4    2.727 s  a2a4 -93
+[163/358] search start d8 openmp  1x8    2.091 s  a2a4 -93
+[164/358] search start d8 openmp  1x16   1.767 s  a2a4 -93
+[165/358] search start d8 mpi     2x1    4.694 s  a2a4 -93
+[166/358] search start d8 mpi     4x1    3.205 s  a2a4 -93
+[167/358] search start d8 mpi     8x1    2.700 s  a2a4 -93
+[168/358] search start d8 mpi    16x1    3.618 s  a2a4 -93
+[169/358] search start d8 hybrid  2x2    3.064 s  a2a4 -93
+[170/358] search start d8 hybrid  2x4    2.175 s  a2a4 -93
+[171/358] search start d8 hybrid  2x8    1.807 s  a2a4 -93
+[172/358] search start d8 hybrid  4x2    2.389 s  a2a4 -93
+[173/358] search start d8 hybrid  4x4    2.003 s  a2a4 -93
+[174/358] search start d8 hybrid  8x2    2.359 s  a2a4 -93
+[175/358] search middlegame d8 serial  1x1   12.448 s  d2d4 -113
+[176/358] search middlegame d8 openmp  1x1   13.570 s  d2d4 -113
+[177/358] search middlegame d8 openmp  1x2    7.386 s  d2d4 -113
+[178/358] search middlegame d8 openmp  1x4    4.267 s  d2d4 -113
+[179/358] search middlegame d8 openmp  1x8    3.164 s  d2d4 -113
+[180/358] search middlegame d8 openmp  1x16   3.304 s  d2d4 -113
+[181/358] search middlegame d8 mpi     2x1   10.528 s  d2d4 -113
+[182/358] search middlegame d8 mpi     4x1    6.559 s  d2d4 -113
+[183/358] search middlegame d8 mpi     8x1    4.760 s  d2d4 -113
+[184/358] search middlegame d8 mpi    16x1    5.824 s  d2d4 -113
+[185/358] search middlegame d8 hybrid  2x2    8.077 s  d2d4 -113
+[186/358] search middlegame d8 hybrid  2x4    4.942 s  d2d4 -113
+[187/358] search middlegame d8 hybrid  2x8    4.275 s  d2d4 -113
+[188/358] search middlegame d8 hybrid  4x2    5.276 s  d2d4 -113
+[189/358] search middlegame d8 hybrid  4x4    4.479 s  d2d4 -113
+[190/358] search middlegame d8 hybrid  8x2    4.570 s  d2d4 -113
+[191/358] search kiwipete d9 serial  1x1    6.757 s  e2a6 136
+[192/358] search kiwipete d9 openmp  1x1    7.024 s  e2a6 136
+[193/358] search kiwipete d9 openmp  1x2    4.764 s  e2a6 136
+[194/358] search kiwipete d9 openmp  1x4    3.591 s  e2a6 136
+[195/358] search kiwipete d9 openmp  1x8    3.094 s  e2a6 136
+[196/358] search kiwipete d9 openmp  1x16   3.198 s  e2a6 136
+[197/358] search kiwipete d9 mpi     2x1    5.134 s  e2a6 136
+[198/358] search kiwipete d9 mpi     4x1    3.923 s  e2a6 136
+[199/358] search kiwipete d9 mpi     8x1    3.979 s  e2a6 136
+[200/358] search kiwipete d9 mpi    16x1    5.668 s  e2a6 136
+[201/358] search kiwipete d9 hybrid  2x2    3.768 s  e2a6 136
+[202/358] search kiwipete d9 hybrid  2x4    3.113 s  e2a6 136
+[203/358] search kiwipete d9 hybrid  2x8    3.194 s  e2a6 136
+[204/358] search kiwipete d9 hybrid  4x2    3.323 s  e2a6 136
+[205/358] search kiwipete d9 hybrid  4x4    3.266 s  e2a6 136
+[206/358] search kiwipete d9 hybrid  8x2    3.641 s  e2a6 136
+[207/358] search endgame d11 serial  1x1    4.339 s  b4f4 110
+[208/358] search endgame d11 openmp  1x1    4.816 s  b4f4 110
+[209/358] search endgame d11 openmp  1x2    2.898 s  b4f4 110
+[210/358] search endgame d11 openmp  1x4    1.947 s  b4f4 110
+[211/358] search endgame d11 openmp  1x8    1.438 s  b4f4 110
+[212/358] search endgame d11 openmp  1x16   1.238 s  b4f4 110
+[213/358] search endgame d11 mpi     2x1    3.186 s  b4f4 110
+[214/358] search endgame d11 mpi     4x1    2.206 s  b4f4 110
+[215/358] search endgame d11 mpi     8x1    2.014 s  b4f4 110
+[216/358] search endgame d11 mpi    16x1    2.514 s  b4f4 110
+[217/358] search endgame d11 hybrid  2x2    2.217 s  b4f4 110
+[218/358] search endgame d11 hybrid  2x4    1.656 s  b4f4 110
+[219/358] search endgame d11 hybrid  2x8    1.269 s  b4f4 110
+[220/358] search endgame d11 hybrid  4x2    1.564 s  b4f4 110
+[221/358] search endgame d11 hybrid  4x4    1.264 s  b4f4 110
+[222/358] search endgame d11 hybrid  8x2    1.396 s  b4f4 110
+[223/358] perft start d4 serial  1x1    0.003 s  197281
+[224/358] perft start d4 openmp  1x1    0.003 s  197281
+[225/358] perft start d4 openmp  1x2    0.002 s  197281
+[226/358] perft start d4 openmp  1x4    0.001 s  197281
+[227/358] perft start d4 openmp  1x8    0.001 s  197281
+[228/358] perft start d4 openmp  1x16   0.009 s  197281
+[229/358] perft start d4 mpi     2x1    0.002 s  197281
+[230/358] perft start d4 mpi     4x1    0.001 s  197281
+[231/358] perft start d4 mpi     8x1    0.000 s  197281
+[232/358] perft start d4 mpi    16x1    0.000 s  197281
+[233/358] perft start d5 serial  1x1    0.078 s  4865609
+[234/358] perft start d5 openmp  1x1    0.076 s  4865609
+[235/358] perft start d5 openmp  1x2    0.039 s  4865609
+[236/358] perft start d5 openmp  1x4    0.021 s  4865609
+[237/358] perft start d5 openmp  1x8    0.013 s  4865609
+[238/358] perft start d5 openmp  1x16   0.016 s  4865609
+[239/358] perft start d5 mpi     2x1    0.040 s  4865609
+[240/358] perft start d5 mpi     4x1    0.020 s  4865609
+[241/358] perft start d5 mpi     8x1    0.014 s  4865609
+[242/358] perft start d5 mpi    16x1    0.012 s  4865609
+[243/358] perft start d6 serial  1x1    1.885 s  119060324
+[244/358] perft start d6 openmp  1x1    1.889 s  119060324
+[245/358] perft start d6 openmp  1x2    1.061 s  119060324
+[246/358] perft start d6 openmp  1x4    0.509 s  119060324
+[247/358] perft start d6 openmp  1x8    0.331 s  119060324
+[248/358] perft start d6 openmp  1x16   0.268 s  119060324
+[249/358] perft start d6 mpi     2x1    1.023 s  119060324
+[250/358] perft start d6 mpi     4x1    0.537 s  119060324
+[251/358] perft start d6 mpi     8x1    0.376 s  119060324
+[252/358] perft start d6 mpi    16x1    0.317 s  119060324
+[253/358] perft start d6 hybrid  2x2    0.499 s  119060324
+[254/358] perft start d6 hybrid  2x4    0.330 s  119060324
+[255/358] perft start d6 hybrid  2x8    0.288 s  119060324
+[256/358] perft start d6 hybrid  4x2    0.350 s  119060324
+[257/358] perft start d6 hybrid  4x4    0.272 s  119060324
+[258/358] perft start d6 hybrid  8x2    0.321 s  119060324
+[259/358] perft kiwipete d5 serial  1x1    3.377 s  193690690
+[260/358] perft kiwipete d5 openmp  1x1    3.396 s  193690690
+[261/358] perft kiwipete d5 openmp  1x2    1.718 s  193690690
+[262/358] perft kiwipete d5 openmp  1x4    0.942 s  193690690
+[263/358] perft kiwipete d5 openmp  1x8    0.588 s  193690690
+[264/358] perft kiwipete d5 openmp  1x16   0.477 s  193690690
+[265/358] perft kiwipete d5 mpi     2x1    1.773 s  193690690
+[266/358] perft kiwipete d5 mpi     4x1    0.933 s  193690690
+[267/358] perft kiwipete d5 mpi     8x1    0.597 s  193690690
+[268/358] perft kiwipete d5 mpi    16x1    0.466 s  193690690
+[269/358] perft kiwipete d5 hybrid  2x2    0.934 s  193690690
+[270/358] perft kiwipete d5 hybrid  2x4    0.570 s  193690690
+[271/358] perft kiwipete d5 hybrid  2x8    0.483 s  193690690
+[272/358] perft kiwipete d5 hybrid  4x2    0.606 s  193690690
+[273/358] perft kiwipete d5 hybrid  4x4    0.472 s  193690690
+[274/358] perft kiwipete d5 hybrid  8x2    0.471 s  193690690
+[275/358] search start d8 serial  1x1    6.866 s  a2a4 -93
+[276/358] search start d8 openmp  1x1    7.501 s  a2a4 -93
+[277/358] search start d8 openmp  1x2    4.131 s  a2a4 -93
+[278/358] search start d8 openmp  1x4    2.815 s  a2a4 -93
+[279/358] search start d8 openmp  1x8    2.162 s  a2a4 -93
+[280/358] search start d8 openmp  1x16   1.753 s  a2a4 -93
+[281/358] search start d8 mpi     2x1    4.544 s  a2a4 -93
+[282/358] search start d8 mpi     4x1    3.216 s  a2a4 -93
+[283/358] search start d8 mpi     8x1    2.725 s  a2a4 -93
+[284/358] search start d8 mpi    16x1    3.927 s  a2a4 -93
+[285/358] search start d8 hybrid  2x2    3.129 s  a2a4 -93
+[286/358] search start d8 hybrid  2x4    2.164 s  a2a4 -93
+[287/358] search start d8 hybrid  2x8    1.930 s  a2a4 -93
+[288/358] search start d8 hybrid  4x2    2.501 s  a2a4 -93
+[289/358] search start d8 hybrid  4x4    2.129 s  a2a4 -93
+[290/358] search start d8 hybrid  8x2    2.286 s  a2a4 -93
+[291/358] search middlegame d8 serial  1x1   12.491 s  d2d4 -113
+[292/358] search middlegame d8 openmp  1x1   13.531 s  d2d4 -113
+[293/358] search middlegame d8 openmp  1x2    7.266 s  d2d4 -113
+[294/358] search middlegame d8 openmp  1x4    4.127 s  d2d4 -113
+[295/358] search middlegame d8 openmp  1x8    3.209 s  d2d4 -113
+[296/358] search middlegame d8 openmp  1x16   3.397 s  d2d4 -113
+[297/358] search middlegame d8 mpi     2x1   10.583 s  d2d4 -113
+[298/358] search middlegame d8 mpi     4x1    6.911 s  d2d4 -113
+[299/358] search middlegame d8 mpi     8x1    4.469 s  d2d4 -113
+[300/358] search middlegame d8 mpi    16x1    5.893 s  d2d4 -113
+[301/358] search middlegame d8 hybrid  2x2    6.823 s  d2d4 -113
+[302/358] search middlegame d8 hybrid  2x4    5.172 s  d2d4 -113
+[303/358] search middlegame d8 hybrid  2x8    4.333 s  d2d4 -113
+[304/358] search middlegame d8 hybrid  4x2    5.184 s  d2d4 -113
+[305/358] search middlegame d8 hybrid  4x4    4.370 s  d2d4 -113
+[306/358] search middlegame d8 hybrid  8x2    4.636 s  d2d4 -113
+[307/358] search kiwipete d9 serial  1x1    6.757 s  e2a6 136
+[308/358] search kiwipete d9 openmp  1x1    6.904 s  e2a6 136
+[309/358] search kiwipete d9 openmp  1x2    4.746 s  e2a6 136
+[310/358] search kiwipete d9 openmp  1x4    3.486 s  e2a6 136
+[311/358] search kiwipete d9 openmp  1x8    3.073 s  e2a6 136
+[312/358] search kiwipete d9 openmp  1x16   3.093 s  e2a6 136
+[313/358] search kiwipete d9 mpi     2x1    5.119 s  e2a6 136
+[314/358] search kiwipete d9 mpi     4x1    3.893 s  e2a6 136
+[315/358] search kiwipete d9 mpi     8x1    4.070 s  e2a6 136
+[316/358] search kiwipete d9 mpi    16x1    5.799 s  e2a6 136
+[317/358] search kiwipete d9 hybrid  2x2    3.773 s  e2a6 136
+[318/358] search kiwipete d9 hybrid  2x4    3.207 s  e2a6 136
+[319/358] search kiwipete d9 hybrid  2x8    3.268 s  e2a6 136
+[320/358] search kiwipete d9 hybrid  4x2    3.498 s  e2a6 136
+[321/358] search kiwipete d9 hybrid  4x4    3.370 s  e2a6 136
+[322/358] search kiwipete d9 hybrid  8x2    3.735 s  e2a6 136
+[323/358] search endgame d11 serial  1x1    4.413 s  b4f4 110
+[324/358] search endgame d11 openmp  1x1    4.732 s  b4f4 110
+[325/358] search endgame d11 openmp  1x2    2.861 s  b4f4 110
+[326/358] search endgame d11 openmp  1x4    1.912 s  b4f4 110
+[327/358] search endgame d11 openmp  1x8    1.410 s  b4f4 110
+[328/358] search endgame d11 openmp  1x16   1.235 s  b4f4 110
+[329/358] search endgame d11 mpi     2x1    3.232 s  b4f4 110
+[330/358] search endgame d11 mpi     4x1    2.209 s  b4f4 110
+[331/358] search endgame d11 mpi     8x1    2.106 s  b4f4 110
+[332/358] search endgame d11 mpi    16x1    2.092 s  b4f4 110
+[333/358] search endgame d11 hybrid  2x2    2.166 s  b4f4 110
+[334/358] search endgame d11 hybrid  2x4    1.623 s  b4f4 110
+[335/358] search endgame d11 hybrid  2x8    1.326 s  b4f4 110
+[336/358] search endgame d11 hybrid  4x2    1.631 s  b4f4 110
+[337/358] search endgame d11 hybrid  4x4    1.265 s  b4f4 110
+[338/358] search endgame d11 hybrid  8x2    1.377 s  b4f4 110
+[339/358] perft start d4 serial  1x1    0.003 s  197281
+[340/358] perft start d4 openmp  1x1    0.003 s  197281
+[341/358] perft start d4 openmp  1x2    0.002 s  197281
+[342/358] perft start d4 openmp  1x4    0.001 s  197281
+[343/358] perft start d4 openmp  1x8    0.001 s  197281
+[344/358] perft start d4 openmp  1x16   0.009 s  197281
+[345/358] perft start d4 mpi     2x1    0.002 s  197281
+[346/358] perft start d4 mpi     4x1    0.001 s  197281
+[347/358] perft start d4 mpi     8x1    0.001 s  197281
+[348/358] perft start d4 mpi    16x1    0.000 s  197281
+[349/358] perft start d5 serial  1x1    0.077 s  4865609
+[350/358] perft start d5 openmp  1x1    0.077 s  4865609
+[351/358] perft start d5 openmp  1x2    0.038 s  4865609
+[352/358] perft start d5 openmp  1x4    0.019 s  4865609
+[353/358] perft start d5 openmp  1x8    0.012 s  4865609
+[354/358] perft start d5 openmp  1x16   0.016 s  4865609
+[355/358] perft start d5 mpi     2x1    0.039 s  4865609
+[356/358] perft start d5 mpi     4x1    0.019 s  4865609
+[357/358] perft start d5 mpi     8x1    0.014 s  4865609
+[358/358] perft start d5 mpi    16x1    0.016 s  4865609
+wrote /home/jdavey1/cpp-stuff/chess_engine/parallel/results/runs.csv

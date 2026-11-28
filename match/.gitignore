@@ -1,0 +1,5 @@
+tools/
+games/
+chess_uci
+chess_uci_parallel
+config.json

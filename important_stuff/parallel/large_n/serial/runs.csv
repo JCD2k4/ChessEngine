@@ -1,0 +1,13 @@
+study,name,mode,depth,count,kind,ranks,threads,workers,rep,time,nodes,answer,first,imbalance
+ceiling,ceiling perft d7,perft,7,,ceiling,1,1,1,0,52.661,3195901860,3195901860,,
+ceiling,ceiling perft d7,perft,7,,ceiling,2,1,2,0,54.213,3195901860,3195901860,,
+ceiling,ceiling perft d7,perft,7,,ceiling,4,1,4,0,57.23325,3195901860,3195901860,,
+ceiling,ceiling perft d7,perft,7,,ceiling,8,1,8,0,69.47200000000001,3195901860,3195901860,,
+ceiling,ceiling perft d7,perft,7,,ceiling,16,1,16,0,115.7495,3195901860,3195901860,,
+strong,perft d7,perft,7,,serial,1,1,1,0,53.739,3195901860,3195901860,,
+strong,perft d7,perft,7,,serial,1,1,1,1,52.868,3195901860,3195901860,,
+strong,perft d7,perft,7,,serial,1,1,1,2,52.509,3195901860,3195901860,,
+strong,search start d10,search,10,,serial,1,1,1,0,261.734,2496432116,a2a4 -100,,
+strong,search middlegame d10,search,10,,serial,1,1,1,0,374.295,3163106548,b1c3 -115,,
+strong,search kiwipete d11,search,11,,serial,1,1,1,0,178.359,1214127402,d5e6 108,,
+strong,perft d8,perft,8,,serial,1,1,1,0,1391.103,84998978956,84998978956,,
